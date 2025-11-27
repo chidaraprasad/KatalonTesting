@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Sample Automation Test Case 3 - Login Failed</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ab0342ec-5fcc-48a0-ac87-1c424ff507ca</testCaseGuid>
+</TestCaseEntity>
